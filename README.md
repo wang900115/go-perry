@@ -173,6 +173,7 @@ Each directory generally represents a technical topic, implementation exercise, 
 | `closures_loopvar` | Closures capture variables, not values: heap-allocated closure state, capture-by-value optimization, Go 1.22 per-iteration loop variables and 3-clause copy semantics, goroutines in loops, method values and `defer` evaluating early, and the `go.mod` version gate. |
 | `time_values` | `time.Time` values: reference-time layouts and silent layout mistakes, `Parse` vs `ParseInLocation`, the monotonic clock reading and `Round(0)`, `Equal` vs `==` and map keys, `AddDate` normalization, DST-aware `Add` vs `AddDate`, and embedding `time/tzdata` for Windows. |
 | `flag_cli` | Command-line parsing with `flag`: `NewFlagSet` with `ContinueOnError`, `--`/`-x=v` syntax, parsing stops at the first positional, the `-v false` boolean trap, custom `flag.Value` repeatable flags, `Func`/`BoolFunc`/`TextVar`, `Visit` vs `VisitAll`, `ErrHelp`, and subcommands. |
+| `strconv_parsing` | `strconv` conversions: `Atoi` vs `ParseInt(s, base, bitSize)`, base-0 prefixes and `_`, clamped values with `ErrRange`, `*NumError` with `errors.Is`/`As`, `ParseFloat` overflow vs silent underflow, shortest round-trip `FormatFloat` and float32 `bitSize`, strict `ParseBool`, `Quote`/`Unquote`, and allocation-free `Append*`. |
 
 The topic list is continuously evolving. New topics are welcome.
 
