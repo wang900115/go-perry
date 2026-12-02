@@ -148,6 +148,7 @@ Each directory generally represents a technical topic, implementation exercise, 
 | `file_tracker` | Tracking filesystem events through kernel notifications. |
 | `ebpf` | eBPF examples for tracing process execution and filtering network packets at the kernel level. |
 | `iouring` | Linux `io_uring` experiments using `liburing`, including asynchronous TCP I/O. |
+| `os_exec` | Running child processes with `os/exec`: no shell (literal args), `Output`/`CombinedOutput`/`Run` with buffers, `*exec.ExitError` and `ExitCode`, `Env` and `Stdin`, streaming via `StdoutPipe` before `Wait`, `CommandContext` timeouts and Go 1.20 `WaitDelay`, `ErrNotFound`/`ErrDot`, and portable self re-exec. |
 
 ### 🏗️ Application Patterns
 
