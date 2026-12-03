@@ -175,6 +175,7 @@ Each directory generally represents a technical topic, implementation exercise, 
 | `fmt_formatting` | `fmt` verbs and flags (`%+v`/`%#v`, width/precision, `%*d`, `%[n]`), the Formatter -> GoStringer -> error -> Stringer lookup order, pointer-receiver `String()` and method sets, recovered panics and nil receivers, `%!verb(...)` error strings, avoiding `String()` recursion, and custom `fmt.Formatter` with `fmt.FormatString`. |
 | `flag_cli` | Command-line parsing with `flag`: `NewFlagSet` with `ContinueOnError`, `--`/`-x=v` syntax, parsing stops at the first positional, the `-v false` boolean trap, custom `flag.Value` repeatable flags, `Func`/`BoolFunc`/`TextVar`, `Visit` vs `VisitAll`, `ErrHelp`, and subcommands. |
 | `strconv_parsing` | `strconv` conversions: `Atoi` vs `ParseInt(s, base, bitSize)`, base-0 prefixes and `_`, clamped values with `ErrRange`, `*NumError` with `errors.Is`/`As`, `ParseFloat` overflow vs silent underflow, shortest round-trip `FormatFloat` and float32 `bitSize`, strict `ParseBool`, `Quote`/`Unquote`, and allocation-free `Append*`. |
+| `math_rand_v2` | Pseudo-random numbers with `math/rand/v2`: runtime-seeded concurrency-safe top-level functions and no `Seed`, reproducible `PCG`/`ChaCha8` generators, per-goroutine `*rand.Rand`, generic `rand.N` for `time.Duration` jitter, modulo bias vs unbiased `IntN`, `Shuffle`/`Perm`, weighted picks, `IntN(0)` panics, and `crypto/rand.Text` for secrets. |
 
 The topic list is continuously evolving. New topics are welcome.
 
