@@ -175,6 +175,7 @@ Each directory generally represents a technical topic, implementation exercise, 
 | `fmt_formatting` | `fmt` verbs and flags (`%+v`/`%#v`, width/precision, `%*d`, `%[n]`), the Formatter -> GoStringer -> error -> Stringer lookup order, pointer-receiver `String()` and method sets, recovered panics and nil receivers, `%!verb(...)` error strings, avoiding `String()` recursion, and custom `fmt.Formatter` with `fmt.FormatString`. |
 | `flag_cli` | Command-line parsing with `flag`: `NewFlagSet` with `ContinueOnError`, `--`/`-x=v` syntax, parsing stops at the first positional, the `-v false` boolean trap, custom `flag.Value` repeatable flags, `Func`/`BoolFunc`/`TextVar`, `Visit` vs `VisitAll`, `ErrHelp`, and subcommands. |
 | `strconv_parsing` | `strconv` conversions: `Atoi` vs `ParseInt(s, base, bitSize)`, base-0 prefixes and `_`, clamped values with `ErrRange`, `*NumError` with `errors.Is`/`As`, `ParseFloat` overflow vs silent underflow, shortest round-trip `FormatFloat` and float32 `bitSize`, strict `ParseBool`, `Quote`/`Unquote`, and allocation-free `Append*`. |
+| `const_iota` | Constants and `iota`: untyped vs typed constants, default types (`int`, `float64`, `rune`...), exact arbitrary-precision constant arithmetic and overflow at the point of use, `iota` per-line rules and implicit repetition, enums with `String()`, `_` skips, `1 << iota` bit flags, and non-constant shift typing (`float64(1 << n)`). |
 
 The topic list is continuously evolving. New topics are welcome.
 
