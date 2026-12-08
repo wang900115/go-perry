@@ -130,6 +130,7 @@ Each directory generally represents a technical topic, implementation exercise, 
 | `convert` | Type conversion and data format conversion examples. |
 | `encoding_binary` | `encoding/binary`: big- vs little-endian `PutUint32`/`AppendUint32`, fixed-size struct `Write`/`Read` and why `int` is rejected, `binary.Size` vs `unsafe.Sizeof` padding, Go 1.23 `Encode`/`Decode`/`Append`, uvarint and zigzag varint sizes, `Uvarint` `n` error signalling, and capped length-prefixed framing. |
 | `encoding_csv` | `encoding/csv` (RFC 4180): quoted fields with commas, `""` and newlines, CRLF normalization, streaming `Read` with `FieldPos`/`InputOffset`, `FieldsPerRecord` and `ErrFieldCount` returning the record, `*ParseError` with `LazyQuotes`, `ReuseRecord` aliasing, the Excel UTF-8 BOM, and the buffered `Writer` (`Flush`/`Error`, `UseCRLF`). |
+| `encoding_base64` | `encoding/base64` and `encoding/hex`: the four base64 variants (`+/` vs `-_`, padded vs raw) and why JWT needs `RawURLEncoding`, `CorruptInputError` offsets, exact `EncodedLen` vs upper-bound `DecodedLen` and `dst[:n]`, ignored `\r\n`, `NewEncoder` needing `Close`, `Strict()` and non-canonical padding bits, Go 1.22 `AppendEncode`/`AppendDecode`, and hex `ErrLength`/`InvalidByteError`/`Dump`. |
 
 ### 🔐 Security
 
