@@ -130,6 +130,7 @@ Each directory generally represents a technical topic, implementation exercise, 
 | `convert` | Type conversion and data format conversion examples. |
 | `encoding_binary` | `encoding/binary`: big- vs little-endian `PutUint32`/`AppendUint32`, fixed-size struct `Write`/`Read` and why `int` is rejected, `binary.Size` vs `unsafe.Sizeof` padding, Go 1.23 `Encode`/`Decode`/`Append`, uvarint and zigzag varint sizes, `Uvarint` `n` error signalling, and capped length-prefixed framing. |
 | `encoding_csv` | `encoding/csv` (RFC 4180): quoted fields with commas, `""` and newlines, CRLF normalization, streaming `Read` with `FieldPos`/`InputOffset`, `FieldsPerRecord` and `ErrFieldCount` returning the record, `*ParseError` with `LazyQuotes`, `ReuseRecord` aliasing, the Excel UTF-8 BOM, and the buffered `Writer` (`Flush`/`Error`, `UseCRLF`). |
+| `encoding_base64` | `encoding/base64` and `encoding/hex`: Std vs URL alphabets, padded vs Raw, `CorruptInputError` offsets, ignored `\r`/`\n`, `Strict()` canonical decoding, `DecodedLen` upper bound and `dst[:n]`, Go 1.22 `AppendEncode`, streaming `NewEncoder` needing `Close`, hex errors and `Dump`, and `[]byte` as base64 in JSON. |
 
 ### 🔐 Security
 
