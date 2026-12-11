@@ -150,6 +150,7 @@ Each directory generally represents a technical topic, implementation exercise, 
 | `ebpf` | eBPF examples for tracing process execution and filtering network packets at the kernel level. |
 | `iouring` | Linux `io_uring` experiments using `liburing`, including asynchronous TCP I/O. |
 | `os_exec` | Running child processes with `os/exec`: no shell (literal args), `Output`/`CombinedOutput`/`Run` with buffers, `*exec.ExitError` and `ExitCode`, `Env` and `Stdin`, streaming via `StdoutPipe` before `Wait`, `CommandContext` timeouts and Go 1.20 `WaitDelay`, `ErrNotFound`/`ErrDot`, and portable self re-exec. |
+| `io_fs` | The `io/fs` abstraction: `fs.FS` and optional interfaces (`ReadFileFS`, `SubFS`, ...), slash-only `fs.ValidPath` names, `*fs.PathError` with `ErrNotExist`/`ErrInvalid`, `fs.WalkDir` and `SkipDir`, `fs.Glob` without `**`, `fs.Sub`, embedding wrappers that hide fast paths, `os.DirFS`/`os.CopyFS`, and `fstest.MapFS`/`fstest.TestFS`. |
 
 ### 🏗️ Application Patterns
 
