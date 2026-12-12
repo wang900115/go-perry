@@ -178,6 +178,7 @@ Each directory generally represents a technical topic, implementation exercise, 
 | `flag_cli` | Command-line parsing with `flag`: `NewFlagSet` with `ContinueOnError`, `--`/`-x=v` syntax, parsing stops at the first positional, the `-v false` boolean trap, custom `flag.Value` repeatable flags, `Func`/`BoolFunc`/`TextVar`, `Visit` vs `VisitAll`, `ErrHelp`, and subcommands. |
 | `strconv_parsing` | `strconv` conversions: `Atoi` vs `ParseInt(s, base, bitSize)`, base-0 prefixes and `_`, clamped values with `ErrRange`, `*NumError` with `errors.Is`/`As`, `ParseFloat` overflow vs silent underflow, shortest round-trip `FormatFloat` and float32 `bitSize`, strict `ParseBool`, `Quote`/`Unquote`, and allocation-free `Append*`. |
 | `math_rand_v2` | Pseudo-random numbers with `math/rand/v2`: runtime-seeded concurrency-safe top-level functions and no `Seed`, reproducible `PCG`/`ChaCha8` generators, per-goroutine `*rand.Rand`, generic `rand.N` for `time.Duration` jitter, modulo bias vs unbiased `IntN`, `Shuffle`/`Perm`, weighted picks, `IntN(0)` panics, and `crypto/rand.Text` for secrets. |
+| `io_fs` | Read-only file system abstraction with `io/fs`: the single-method `fs.FS` and optional `ReadFileFS`/`StatFS`/... upgrades (and wrappers that hide them), slash-only `fs.ValidPath` names on every OS, `fstest.MapFS` for tests (reports `ErrNotExist` for invalid names), `WalkDir`/`SkipDir`, per-element `Glob`, `Sub`, the same code on `os.DirFS` via Go 1.23 `os.CopyFS`, and `fstest.TestFS`. |
 
 The topic list is continuously evolving. New topics are welcome.
 
