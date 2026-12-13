@@ -144,6 +144,7 @@ Each directory generally represents a technical topic, implementation exercise, 
 | `schnorr` | Schnorr signatures and cryptography-related examples. |
 | `cert` | X.509 certificate parsing and inspection examples. |
 | `pqc` | Post-quantum cryptography examples using ML-KEM for shared-secret establishment and ML-DSA for digital signatures. |
+| `crypto_hmac` | Hashing with `crypto/sha256` and authentication with `crypto/hmac`: `Sum256` vs streaming `hash.Hash`, `Sum(b)` appending and `Reset`, why `sha256(key||msg)` is unsafe (length extension), constant-time `hmac.Equal` on decoded bytes, and webhook signature verification with timestamp replay protection. |
 | `os_root` | Go 1.24/1.25 `os.Root`: traversal-resistant file access that blocks `../` and symlink escapes, compared with naive `filepath.Join` and `filepath.IsLocal`. |
 
 ### ⚙️ System Programming
