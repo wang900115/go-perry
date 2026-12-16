@@ -53,6 +53,7 @@ Each directory generally represents a technical topic, implementation exercise, 
 | `sync_map` | `sync.Map` examples. |
 | `sync_once` | `sync.Once` and Go 1.21 `OnceFunc`/`OnceValue`/`OnceValues`: one-time lazy init, its atomic fast path, and panic/error caching behavior. |
 | `sync_atomic` | `sync/atomic` typed atomics: lock-free counters, CAS loops, `atomic.Pointer` copy-on-write config hot-swap, and Go 1.23 `Or`/`And` flags. |
+| `sync_waitgroup` | `sync.WaitGroup` in depth: the `Add`/`Done`/`Wait` contract and Go 1.25 `wg.Go`, why `Add` must happen before `go` and `Wait`, the negative counter panic, copying (`go vet` copylocks) vs `*sync.WaitGroup`, reuse after `Wait`, race-free result collection, semaphore-bounded concurrency, and why a panic in `wg.Go` still crashes the program. |
 | `time_timer` | `time.Timer`/`Ticker`/`AfterFunc` and the Go 1.23 timer semantics: synchronous timer channels, no stale values after `Stop`/`Reset`, dropped ticks. |
 | `worker_pool` | Worker pool pattern examples. |
 | `workerpool` | Additional worker pool implementations and experiments. |
