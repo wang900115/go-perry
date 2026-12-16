@@ -80,6 +80,7 @@ Each directory generally represents a technical topic, implementation exercise, 
 | `multipartload` | Multipart file upload client/server examples. |
 | `http_servemux` | Go 1.22+ `net/http.ServeMux` routing: method patterns, `{id}`/`{path...}`/`{$}` wildcards, `PathValue`, most-specific-wins precedence, automatic 405 with `Allow`, redirects, registration-time conflict panics, and Go 1.23 `r.Pattern`. |
 | `net_url` | `net/url`: parsing into `Scheme`/`Host`/`Path`/`RawQuery`, `Hostname`/`Port` and `Redacted`, `Query()` returning a fresh `url.Values` copy and sorted `Encode`, `PathEscape` vs `QueryEscape` (`%20` vs `+`), building with `URL{}`/`JoinPath`/`Values`, RFC 3986 `ResolveReference`, and lenient `Parse` pitfalls (`localhost:8080`, scheme-less hosts) with http(s) validation. |
+| `net_netip` | IP addresses as values with `net/netip`: comparable `netip.Addr` (map keys, `==`) vs the `net.IP` byte slice, strict `ParseAddr`, IPv4 vs IPv6 vs IPv4-mapped (`Unmap`), zones, numeric `Compare`/sorting, `IsPrivate`/`IsLoopback`/... classification, `Prefix` (`Contains`, `Masked`, `Overlaps`), `AddrPort`, `Next`/`Prev`, `net.IP` conversion, and a CIDR allowlist. |
 
 ### 🔗 Distributed Systems
 
