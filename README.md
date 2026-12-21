@@ -148,6 +148,7 @@ Each directory generally represents a technical topic, implementation exercise, 
 | `cert` | X.509 certificate parsing and inspection examples. |
 | `pqc` | Post-quantum cryptography examples using ML-KEM for shared-secret establishment and ML-DSA for digital signatures. |
 | `crypto_hmac` | Hashing with `crypto/sha256` and authentication with `crypto/hmac`: `Sum256` vs streaming `hash.Hash`, `Sum(b)` appending and `Reset`, why `sha256(key||msg)` is unsafe (length extension), constant-time `hmac.Equal` on decoded bytes, and webhook signature verification with timestamp replay protection. |
+| `crypto_aesgcm` | Authenticated encryption with AES-GCM (`crypto/aes` + `crypto/cipher`): 16/24/32-byte keys, the `cipher.AEAD` `Seal`/`Open` append API and the `nonce||ciphertext||tag` layout, tamper and truncation detection, additional data (AAD) binding ciphertexts to their context, why nonce reuse leaks plaintext (CTR keystream XOR), Go 1.24 `NewGCMWithRandomNonce`, and a base64url cookie box. |
 | `os_root` | Go 1.24/1.25 `os.Root`: traversal-resistant file access that blocks `../` and symlink escapes, compared with naive `filepath.Join` and `filepath.IsLocal`. |
 
 ### ⚙️ System Programming
