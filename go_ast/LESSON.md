@@ -270,8 +270,8 @@ func commentsNeedAFlag() {
 }
 
 // 7. Syntax errors come back as scanner.ErrorList, together with a partial
-// AST. By default only the first error per line is kept (and at most 10);
-// parser.AllErrors reports all of them.
+// AST. By default only the first error per line is kept and parsing stops
+// after more than 10 errors; parser.AllErrors reports all of them.
 func syntaxErrors() {
 	section("7. syntax errors (scanner.ErrorList)")
 	bad := "package p\nfunc f() { a := [1, 2 }\nfunc g() { if {} }\nfunc h() {}\n"
