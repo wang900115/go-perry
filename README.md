@@ -4,6 +4,10 @@
 
 # go-perry
 
+> [!NOTE]
+> **This repository is archived and no longer maintained.**
+> It is kept as a read-only reference. The examples are learning material, not production code: third-party dependencies are not updated anymore and may have known vulnerabilities. Topics that rely on external services (Kafka, RabbitMQ, Redis, databases, ...) need those services to run.
+
 A collection of Golang experiments, and topic-based examples.
 Each directory generally represents a technical topic, implementation exercise, or experiment focused on a specific Go mechanism.
 
@@ -197,9 +201,11 @@ Each directory generally represents a technical topic, implementation exercise, 
 | `go_ast` | Reading and rewriting Go source with `go/token`, `go/parser`, `go/ast` and `go/format`: `FileSet` and compact `token.Pos`, `ParseFile`/`ParseExpr`, precedence in the tree shape, `ast.Inspect` (`f(nil)` on exit) vs Go 1.23 `ast.Preorder` vs Go 1.25 `ast.PreorderStack`, comments only with `ParseComments`, `scanner.ErrorList` with a partial AST and `AllErrors`, a tiny linter, and why a syntax-only rename needs `go/types`. |
 | `math_big` | Arbitrary-precision arithmetic with `math/big`: the receiver-is-destination API (`z.Add(x, y)`), aliasing and allocation-free reuse, why shallow copies of `big.Int` share words (use `Set`), `Cmp` instead of `==`, truncated `Quo`/`Rem` vs Euclidean `Div`/`Mod`, base-0 `SetString`, exact `big.Rat` for money and `FloatString` rounding, `big.Float` precision in bits and `Acc`, and `Exp`/`ProbablyPrime` (not constant-time). |
 
-The topic list is continuously evolving. New topics are welcome.
+The topic list is final. The repository is archived, so new topics and pull requests are no longer accepted; fork it if you want to keep experimenting.
 
 ## Contributing
+
+> The repository is archived: pull requests can no longer be opened. The guide below is kept for reference and for forks.
 
 Contributions are welcome.
 

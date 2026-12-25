@@ -1,5 +1,7 @@
 # Contributing to go-perry
 
+> **This repository is archived.** New issues and pull requests are no longer accepted. This guide is kept for reference; fork the repository to continue experimenting.
+
 Thank you for contributing to `go-perry`.
 
 `go-perry` is a collection of Go experiments and topic-based implementations.
