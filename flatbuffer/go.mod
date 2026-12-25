@@ -2,4 +2,4 @@ module flatbuffer
 
 go 1.27.1
 
-require github.com/google/flatbuffers v25.12.19+incompatible
+require github.com/google/flatbuffers v26.12.11+incompatible
